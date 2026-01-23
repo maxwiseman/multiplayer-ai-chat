@@ -1,24 +1,24 @@
 {
-  "name": "@multiplayer-ai-chat/auth",
-  "type": "module",
-  "exports": {
-    ".": {
-      "default": "./src/index.ts"
-    },
-    "./*": {
-      "default": "./src/*.ts"
-    }
-  },
-  "scripts": {},
-  "dependencies": {
-    "@multiplayer-ai-chat/db": "workspace:*",
-    "@multiplayer-ai-chat/env": "workspace:*",
-    "better-auth": "catalog:",
-    "dotenv": "catalog:",
-    "zod": "catalog:"
-  },
-  "devDependencies": {
-    "@multiplayer-ai-chat/config": "workspace:*",
-    "typescript": "catalog:"
-  }
+	"name": "@multiplayer-ai-chat/auth",
+	"type": "module",
+	"exports": {
+		".": {
+			"default": "./src/index.ts"
+		},
+		"./*": {
+			"default": "./src/*.ts"
+		}
+	},
+	"scripts": {},
+	"dependencies": {
+		"@multiplayer-ai-chat/db": "workspace:*",
+		"@multiplayer-ai-chat/env": "workspace:*",
+		"better-auth": "catalog:",
+		"dotenv": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@multiplayer-ai-chat/config": "workspace:*",
+		"typescript": "catalog:"
+	}
 }

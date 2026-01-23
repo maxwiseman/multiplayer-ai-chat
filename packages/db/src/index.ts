@@ -12,3 +12,6 @@ neonConfig.webSocketConstructor = ws;
 
 const sql = neon(env.DATABASE_URL);
 export const db = drizzle(sql, { schema });
+
+// Re-export commonly used drizzle utilities to avoid duplicate package issues in monorepo
+export { and, asc, desc, eq, or, sql as sqlExpr } from "drizzle-orm";
