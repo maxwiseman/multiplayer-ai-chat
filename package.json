@@ -1,0 +1,42 @@
+{
+  "name": "multiplayer-ai-chat",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ],
+    "catalog": {
+      "dotenv": "^17.2.2",
+      "zod": "^4.1.13",
+      "typescript": "^5",
+      "better-auth": "^1.4.9"
+    }
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "db:push": "turbo -F @multiplayer-ai-chat/db db:push",
+    "db:studio": "turbo -F @multiplayer-ai-chat/db db:studio",
+    "db:generate": "turbo -F @multiplayer-ai-chat/db db:generate",
+    "db:migrate": "turbo -F @multiplayer-ai-chat/db db:migrate",
+    "check": "biome check --write ."
+  },
+  "dependencies": {
+    "@multiplayer-ai-chat/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0",
+    "@multiplayer-ai-chat/config": "workspace:*",
+    "@types/node": "^22.13.14",
+    "turbo": "^2.6.3",
+    "typescript": "catalog:"
+  },
+  "packageManager": "bun@1.3.1"
+}

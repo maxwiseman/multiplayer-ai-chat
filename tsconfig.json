@@ -1,0 +1,3 @@
+{
+  "extends": "@multiplayer-ai-chat/config/tsconfig.base.json"
+}
